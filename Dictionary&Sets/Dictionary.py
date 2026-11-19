@@ -6,7 +6,7 @@
 dic ={
     "name": "Tahreem Sana",
     "Degree" : "bsit",
-    "age": 18,
+    "age": 19,
     "is_student": True,
     "marks": 72.3,
     12 : 19
