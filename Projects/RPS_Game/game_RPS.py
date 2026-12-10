@@ -1,3 +1,4 @@
+'this is a simple rock-paper-scissors game where the user plays against the computer. The user inputs their choice, and the computer randomly selects its choice. The game then determines the winner based on the rules of rock-paper-scissors.'
 """
 WORKFLOW OF PROJECT:
 1- user input(rock,paper ,scissor)
